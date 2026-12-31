@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Crown -->
+    <path
+        android:fillColor="#1E3A5F"
+        android:pathData="M10,28 Q48,14 86,28 L77,50 L19,50 Z" />
+
+    <!-- Crown upper highlight -->
+    <path
+        android:fillColor="#2A4F7D"
+        android:pathData="M13,29 Q48,17 83,29 L79,38 Q48,29 17,38 Z" />
+
+    <!-- Gold trim line -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M19,48 L77,48 L77,51 L19,51 Z" />
+
+    <!-- Hat band -->
+    <path
+        android:fillColor="#0F1B2E"
+        android:pathData="M19,51 L77,51 L77,60 L19,60 Z" />
+
+    <!-- Visor / brim -->
+    <path
+        android:fillColor="#090D16"
+        android:pathData="M15,60 C29,76 67,76 81,60 L77,58 C64,66 32,66 19,58 Z" />
+
+    <!-- Visor sheen -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M24,62 C36,70 60,70 72,62 C60,66 36,66 24,62 Z" />
+
+    <!-- Badge shield outer -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M48,24 L58,27.5 L57,37.5 C57,42 48,46.5 48,46.5 C48,46.5 39,42 39,37.5 L38,27.5 Z" />
+
+    <!-- Badge shield inner -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M48,27 L55,29.5 L54.3,37 C54.3,40.2 48,43.5 48,43.5 C48,43.5 41.7,40.2 41.7,37 L41,29.5 Z" />
+
+    <!-- Badge star -->
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M48,30.5 L49.6,34 L53.4,34.5 L50.6,37.1 L51.3,40.8 L48,39 L44.7,40.8 L45.4,37.1 L42.6,34.5 L46.4,34 Z" />
+
+</vector>

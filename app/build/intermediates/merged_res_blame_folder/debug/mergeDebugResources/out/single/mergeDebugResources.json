@@ -1,0 +1,182 @@
+[
+    {
+        "merged": "com.example.myapplication.app-debug-73:/drawable_ic_visibility_off.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/drawable/ic_visibility_off.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_admin_signup.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/admin_signup.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_admin_profile.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/admin_profile.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_signup.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/signup.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_activity_main.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/drawable_ic_person_placeholder.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/drawable/ic_person_placeholder.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/drawable_ic_add_location.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/drawable/ic_add_location.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/drawable_ic_close.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_user_item.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/user_item.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/drawable_ic_visibility.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/drawable/ic_visibility.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_admin_dashboard.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/admin_dashboard.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_dialog_forgot_password.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/dialog_forgot_password.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_first_page.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/first_page.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_user_list.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/user_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_report_item.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/report_item.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_admin_reports.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/admin_reports.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/menu_menu_main.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_content_main.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_report.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/report.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_reports.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/reports.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_user_dashboard.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/user_dashboard.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_profile.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/profile.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/drawable_ic_police_hat.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/drawable/ic_police_hat.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/layout_dialog_report_detail.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/layout/dialog_report_detail.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/drawable_ic_add_photo.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/drawable/ic_add_photo.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/xml_backup_rules.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.myapplication.app-main-75:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-73:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-75:/mipmap-xhdpi/ic_launcher_round.webp"
+    }
+]
